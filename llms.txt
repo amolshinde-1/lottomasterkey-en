@@ -1,0 +1,31 @@
+# Lotto Master Key Explained
+
+> Lotto Master Key Explained describes Lotto Master Key, a $177 web dashboard that suggests lottery numbers, in plain English. Independent and affiliate-funded.
+
+## Facts (checked 11 December 2026)
+- Lotto Master Key is a browser dashboard that suggests numbers; it doesn't change odds.
+- $177 one-time with three bonus ebooks and a 60-day refund.
+- Each lottery draw is independent; past numbers don't make any number 'due'.
+- Help: 1-800-MY-RESET (1-800-697-3738).
+
+## Pages
+- [Home](https://lottomasterkey-en.vercel.app/): Lotto Master Key in plain English: what the lottery number dashboard does, what $177 gets you, how the refund works and why the odds stay the same.
+- [What a random number generator does](https://lottomasterkey-en.vercel.app/blog/what-a-random-number-generator-does/): Some lottery games are drawn by computer. What a random number generator is, how lotteries test it, and why past results can't predict the next draw.
+- [The gambler's fallacy, in plain English](https://lottomasterkey-en.vercel.app/blog/gamblers-fallacy-explained/): The gambler's fallacy is believing a number is 'due' because it hasn't come up lately. Why it feels right, why it's wrong, and how tools play on it.
+- [The near-miss effect, explained](https://lottomasterkey-en.vercel.app/blog/near-miss-effect-explained/): Matching four of five numbers feels like almost winning. Why near misses keep people playing, what research says about them, and how to keep them in perspective.
+- [Lucky numbers and lottery superstition](https://lottomasterkey-en.vercel.app/blog/lucky-numbers-and-superstition/): Why people play birthdays, lucky 7s and 'signs', what it does and doesn't change, and the one real cost of popular numbers: sharing a jackpot.
+- [Smart Picks](https://lottomasterkey-en.vercel.app/focus-areas/smart-picks/): Lotto Master Key's Smart Picks explained simply: a button that suggests numbers. Same chance as any other numbers, including a free Quick Pick.
+- [Past Results and Frequency Charts](https://lottomasterkey-en.vercel.app/focus-areas/past-results-and-frequency-charts/): Lotto Master Key's past results and frequency charts explained simply: they show what already happened, not what will happen next.
+- [Multi-Game Coverage](https://lottomasterkey-en.vercel.app/focus-areas/multi-game-coverage/): Lotto Master Key says it covers 100+ lottery games, but there's no public list. How to check your game, explained simply.
+- [Winner-Planning Guides](https://lottomasterkey-en.vercel.app/focus-areas/winner-planning-guides/): The three free Lotto Master Key ebooks, simply explained: taxes, privacy and planning after a win. Useful reading, not professional advice.
+- [What Is It](https://lottomasterkey-en.vercel.app/product-overview/): What Lotto Master Key is, in plain English: a website you log into that suggests lottery numbers and shows past results. No downloads, $177 once.
+- [How It Works](https://lottomasterkey-en.vercel.app/how-it-works/): How Lotto Master Key works in simple steps: log in, pick a game, press Smart Picks, look at past results. Plus what the 'AI' part really means.
+- [Benefits](https://lottomasterkey-en.vercel.app/benefits/): The real benefits of Lotto Master Key in simple words: quick number ideas, history in one place, any device, one payment, free ebooks and a 60-day refund.
+- [Lotto Master Key Review](https://lottomasterkey-en.vercel.app/lotto-master-key-review/): A simple Lotto Master Key review: the good (easy, one price, refund), the not-so-good (AI claims, no named maker) and who should skip it.
+- [Pros and Cons](https://lottomasterkey-en.vercel.app/pros-and-cons/): Lotto Master Key pros and cons in plain words: easy, one payment, refund and ebooks versus no better odds, no named maker and extra upsells.
+- [Price](https://lottomasterkey-en.vercel.app/price/): Lotto Master Key costs $177, paid once, on the official page. What's included, the crossed-out $790 and the 60-day money-back guarantee, simply explained.
+- [Where to Buy](https://lottomasterkey-en.vercel.app/where-to-buy/): Where to buy Lotto Master Key: only the official page at trylottomasterkey.com. Why copycat pages are risky, explained in plain words.
+- [Alternatives](https://lottomasterkey-en.vercel.app/alternatives/): Free alternatives to Lotto Master Key with exactly the same chances: Quick Pick, your own favourite numbers and the official lottery app.
+- [FAQ](https://lottomasterkey-en.vercel.app/faq/): Plain answers about Lotto Master Key: what it is, cost, refunds, installing, winning chances, who made it and where to get gambling help.
+- [Focus Areas](https://lottomasterkey-en.vercel.app/focus-areas/): Lotto Master Key's four features explained in plain English: Smart Picks, past results, game coverage and the bonus ebooks.
+- [Blog](https://lottomasterkey-en.vercel.app/blog/): Plain-English articles on random number generators, the gambler's fallacy, near misses and lucky numbers.
